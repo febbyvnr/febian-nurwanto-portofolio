@@ -17,11 +17,12 @@ export default function Home(){
                         <span className="gradient-text">Informatics Student</span>
                     </h1>
                     <p className="hero-desc">
-                        6th-semester Informatics student (GPA: 3.87/4.00) with a solid foundation in Java-based
-                        application development and database management. Experienced in building transaction
-                        processing systems such as a Java-based Point of Sale application, e-commerce platforms with
-                        secure checkout workflows, and cross-border collaboration with SL2 & Meta. Seeking a Full
-                        stack Developer Intern position to contribute to impactful software development.
+                        6th-semester Informatics student (GPA: 3.87/4.00) with experience in building modern web
+                        applications using React and Laravel. Skilled in developing responsive user interfaces, integrating
+                        RESTful APIs, and building full-stack systems such as e-commerce platforms, dashboard
+                        applications, and transaction-processing systems. Experienced in international collaboration
+                        through projects with Sustainable Living Lab (SL2) & Meta. Seeking a Full-stack Developer
+                        Intern position to contribute to scalable and impactful web solutions
                     </p>
                     <div className="hero-buttons">
                         <Link to="/about" className="btn-primary">
