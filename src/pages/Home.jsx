@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import profile from "../assets/profile-photo.JPG";
 import project1 from "../assets/project1.png";
@@ -6,6 +6,7 @@ import project2 from "../assets/project2.png";
 import resume from "../assets/Febian Nurwanto_CV_LoR.pdf";
 
 export default function Home(){
+    const [viewer, setViewer] = useState(null);
     return(
         <>
             <section className="hero container">
@@ -27,15 +28,13 @@ export default function Home(){
                             GET IN TOUCH
                             <i className="bi bi-send"></i>
                         </Link>
-                        <a 
-                            href={resume} 
-                            target="_blank" 
-                            rel="noopener noreferrer"
+                        <button 
                             className="btn-outline"
+                            onClick={() => setViewer(resume)}
                         >
                             VIEW RESUME
                             <i className="bi bi-download"></i>
-                        </a>
+                        </button>
                     </div>
                 </div>
                 <div className="hero-right">
@@ -150,6 +149,19 @@ export default function Home(){
                     </div>
                 </div>
             </section>
+            {viewer && (
+                <div className="media-viewer" onClick={() => setViewer(null)}>
+                    <div className="viewer-content" onClick={(e) => e.stopPropagation()}>
+                        <iframe src={viewer} title="resume"></iframe>
+                        <button 
+                            className="close-btn"
+                            onClick={() => setViewer(null)}
+                        >
+                            <i className="bi bi-x-lg"></i>
+                        </button>
+                    </div>
+                </div>
+            )}
         </>
     )
 }

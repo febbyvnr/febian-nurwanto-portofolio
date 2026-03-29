@@ -695,3 +695,10 @@ img{
     max-width:100%;
     height:auto;
 }
+
+.viewer-content iframe{
+    width:90vw;
+    height:85vh;
+    border:none;
+    border-radius:10px;
+}
