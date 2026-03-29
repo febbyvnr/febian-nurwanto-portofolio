@@ -152,7 +152,7 @@ export default function Home(){
             {viewer && (
                 <div className="media-viewer" onClick={() => setViewer(null)}>
                     <div className="viewer-content" onClick={(e) => e.stopPropagation()}>
-                        <iframe src={viewer} title="resume"></iframe>
+                        <iframe src={`${viewer}#view=FitH`} title="pdf"></iframe>
                         <button 
                             className="close-btn"
                             onClick={() => setViewer(null)}
