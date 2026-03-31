@@ -8,12 +8,12 @@ export default function Footer() {
                         febbyvenera@gmail.com | +62 823 2630 5293
                     </p>
                 </div>
-                <div className="footer-links">
+                {/* <div className="footer-links">
                     <a href="/">HOME</a>
                     <a href="/experience">EXPERIENCES</a>
                     <a href="/projects">PROJECTS</a>
                     <a href="/about">ABOUT</a>
-                </div>
+                </div> */}
                 <div className="footer-social">
                     <a href="https://github.com/febbyvnr"><i className="bi bi-github"></i></a>
                     <a href="https://www.linkedin.com/in/febiannurwanto"><i className="bi bi-linkedin"></i></a>
